@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="0 0 140 140">
+  <rect width="140" height="140" fill="#e0e0e0"/>
+  <circle cx="70" cy="50" r="28" fill="#9e9e9e"/>
+  <ellipse cx="70" cy="115" rx="40" ry="30" fill="#9e9e9e"/>
+  <text x="70" y="135" text-anchor="middle" font-size="10" fill="#666">Фото</text>
+</svg>
